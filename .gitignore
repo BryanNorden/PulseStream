@@ -1,0 +1,120 @@
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# JetBrains
+.idea/
+*.iml
+
+# =========================
+# Logs
+# =========================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Node / TypeScript
+# =========================
+node_modules/
+dist/
+build/
+.turbo/
+.next/
+.vercel/
+coverage/
+*.tsbuildinfo
+
+# =========================
+# React / Frontend
+# =========================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# =========================
+# Backend
+# =========================
+backend/node_modules/
+backend/dist/
+backend/.cache/
+
+# =========================
+# iOS / tvOS (Xcode)
+# =========================
+DerivedData/
+*.xcuserstate
+*.xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+
+# SwiftPM
+.build/
+Packages/
+Package.resolved
+
+# CocoaPods (if used)
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# =========================
+# Fastlane
+# =========================
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# =========================
+# Simulator / Devices
+# =========================
+*.simruntime
+*.device
+*.dSYM
+*.ipa
+
+# =========================
+# PulseStream-specific
+# =========================
+# Generated timelines / mock frames
+data/generated/
+mock/output/
+
+# Debug recordings
+*.pslog
+*.pstrace
+
+# Local discovery artifacts
+bonjour-cache/
+
+# =========================
+# Misc
+# =========================
+*.swp
+*.swo
+*.bak
+*.tmp
+
