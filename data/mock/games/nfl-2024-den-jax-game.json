@@ -1,0 +1,24 @@
+{
+  "gameId": "nfl-2024-den-jax",
+  "timestamp": "2024-12-21T16:05:00Z",
+  "teams": {
+    "away": {
+      "id": "JAX",
+      "name": "Jacksonville Jaguars"
+    },
+    "home": {
+      "id": "DEN",
+      "name": "Denver Broncos"
+    }
+  },
+  "viewState": {
+    "quarter": 3,
+    "clock": "8:42",
+    "awayScore": 14,
+    "homeScore": 24,
+    "down": 1,
+    "distance": 10,
+    "yardLine": "JAX 25",
+    "possession": "JAX"
+  }
+}

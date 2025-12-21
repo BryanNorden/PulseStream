@@ -1,0 +1,75 @@
+{
+  "gameId": "nfl-2024-den-jax",
+  "players": [
+    {
+      "id": "p-lawrence",
+      "name": "Trevor Lawrence",
+      "team": "JAX",
+      "position": "QB",
+      "number": "16"
+    },
+    {
+      "id": "p-etienne",
+      "name": "Travis Etienne Jr.",
+      "team": "JAX",
+      "position": "RB",
+      "number": "1"
+    },
+    {
+      "id": "p-kirk",
+      "name": "Christian Kirk",
+      "team": "JAX",
+      "position": "WR",
+      "number": "13"
+    },
+    {
+      "id": "p-ridley",
+      "name": "Calvin Ridley",
+      "team": "JAX",
+      "position": "WR",
+      "number": "0"
+    },
+    {
+      "id": "p-allen-jax",
+      "name": "Josh Allen",
+      "team": "JAX",
+      "position": "LB",
+      "number": "41"
+    },
+    {
+      "id": "p-nix",
+      "name": "Bo Nix",
+      "team": "DEN",
+      "position": "QB",
+      "number": "10"
+    },
+    {
+      "id": "p-mclaughlin",
+      "name": "Javonte Williams",
+      "team": "DEN",
+      "position": "RB",
+      "number": "33"
+    },
+    {
+      "id": "p-sutton",
+      "name": "Courtland Sutton",
+      "team": "DEN",
+      "position": "WR",
+      "number": "14"
+    },
+    {
+      "id": "p-jeudy",
+      "name": "Marvin Mims Jr.",
+      "team": "DEN",
+      "position": "WR",
+      "number": "25"
+    },
+    {
+      "id": "p-surtain",
+      "name": "Patrick Surtain II",
+      "team": "DEN",
+      "position": "CB",
+      "number": "2"
+    }
+  ]
+}

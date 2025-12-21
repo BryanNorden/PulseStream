@@ -1,0 +1,54 @@
+{
+  "highlights": [
+    {
+      "id": "hl-1",
+      "teamId": "HOU",
+      "quarter": 1,
+      "clock": "9:15",
+      "clockMs": 345000,
+      "type": "td-pass",
+      "title": "TOUCHDOWN TEXANS",
+      "description": "C.J. Stroud 12 yard TD pass to Nico Collins"
+    },
+    {
+      "id": "hl-2",
+      "teamId": "IND",
+      "quarter": 1,
+      "clock": "4:32",
+      "clockMs": 628000,
+      "type": "fg",
+      "title": "Field Goal COLTS",
+      "description": "Matt Gay 38 yard FG"
+    },
+    {
+      "id": "hl-3",
+      "teamId": "IND",
+      "quarter": 2,
+      "clock": "13:45",
+      "clockMs": 975000,
+      "type": "big-play",
+      "title": "BIG PLAY",
+      "description": "Jonathan Taylor 28 yard run"
+    },
+    {
+      "id": "hl-4",
+      "teamId": "IND",
+      "quarter": 2,
+      "clock": "10:22",
+      "clockMs": 1178000,
+      "type": "td-run",
+      "title": "TOUCHDOWN COLTS",
+      "description": "Anthony Richardson 8 yard TD run"
+    },
+    {
+      "id": "hl-5",
+      "teamId": "HOU",
+      "quarter": 2,
+      "clock": "7:18",
+      "clockMs": 1362000,
+      "type": "td-pass",
+      "title": "TOUCHDOWN TEXANS",
+      "description": "C.J. Stroud 18 yard TD pass to Tank Dell"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "gameId": "nfl-2024-den-jax",
+  "frames": [
+    {
+      "clockMs": 380000,
+      "type": "highlight",
+      "payload": {
+        "id": "h1",
+        "type": "TD",
+        "quarter": 1,
+        "playTime": "7:42",
+        "description": "Bo Nix 18 yard TD pass to Courtland Sutton"
+      }
+    },
+    {
+      "clockMs": 720000,
+      "type": "highlight",
+      "payload": {
+        "id": "h2",
+        "type": "TD",
+        "quarter": 1,
+        "playTime": "2:03",
+        "description": "Trevor Lawrence 42 yard TD pass to Christian Kirk"
+      }
+    },
+    {
+      "clockMs": 1050000,
+      "type": "highlight",
+      "payload": {
+        "id": "h3",
+        "type": "TD",
+        "quarter": 2,
+        "playTime": "11:32",
+        "description": "Javonte Williams 8 yard TD run"
+      }
+    },
+    {
+      "clockMs": 1290000,
+      "type": "highlight",
+      "payload": {
+        "id": "h4",
+        "type": "TD",
+        "quarter": 2,
+        "playTime": "7:28",
+        "description": "Travis Etienne Jr. 25 yard TD run"
+      }
+    },
+    {
+      "clockMs": 1440000,
+      "type": "highlight",
+      "payload": {
+        "id": "h5",
+        "type": "BIG_PLAY",
+        "quarter": 2,
+        "playTime": "4:52",
+        "description": "Bo Nix 64 yard pass to Marvin Mims Jr."
+      }
+    },
+    {
+      "clockMs": 1500000,
+      "type": "highlight",
+      "payload": {
+        "id": "h6",
+        "type": "TD",
+        "quarter": 2,
+        "playTime": "3:48",
+        "description": "Bo Nix 3 yard TD run"
+      }
+    },
+    {
+      "clockMs": 1800000,
+      "type": "gameState",
+      "payload": {
+        "quarter": 3,
+        "clock": "10:00",
+        "awayScore": 14,
+        "homeScore": 21,
+        "down": 1,
+        "distance": 10,
+        "yardLine": "DEN 35",
+        "possession": "DEN"
+      }
+    },
+    {
+      "clockMs": 1860000,
+      "type": "highlight",
+      "payload": {
+        "id": "h7",
+        "type": "FG",
+        "quarter": 3,
+        "playTime": "9:15",
+        "description": "Wil Lutz 35 yard FG"
+      }
+    }
+  ]
+}

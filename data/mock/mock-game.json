@@ -1,0 +1,15 @@
+{
+  "gameId": "hou-ind-2024-11-30",
+  "startTimeUtc": "2024-11-30T18:00:00Z",
+  "isLive": false,
+  "period": 2,
+  "clockMs": 1529000,
+  "score": { "home": 17, "away": 14 },
+  "possession": "IND",
+  "downDistance": "3rd & 1",
+  "ballOn": "IND 52",
+  "teams": {
+    "home": { "id": "IND", "name": "Indianapolis Colts" },
+    "away": { "id": "HOU", "name": "Houston Texans" }
+  }
+}

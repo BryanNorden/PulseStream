@@ -1,0 +1,75 @@
+{
+  "gameId": "nfl-2024-lar-sea",
+  "players": [
+    {
+      "id": "p-stafford",
+      "name": "Matthew Stafford",
+      "team": "LAR",
+      "position": "QB",
+      "number": "9"
+    },
+    {
+      "id": "p-kupp",
+      "name": "Cooper Kupp",
+      "team": "LAR",
+      "position": "WR",
+      "number": "10"
+    },
+    {
+      "id": "p-nacua",
+      "name": "Puka Nacua",
+      "team": "LAR",
+      "position": "WR",
+      "number": "17"
+    },
+    {
+      "id": "p-kyren",
+      "name": "Kyren Williams",
+      "team": "LAR",
+      "position": "RB",
+      "number": "23"
+    },
+    {
+      "id": "p-donald",
+      "name": "Aaron Donald",
+      "team": "LAR",
+      "position": "DT",
+      "number": "99"
+    },
+    {
+      "id": "p-geno",
+      "name": "Geno Smith",
+      "team": "SEA",
+      "position": "QB",
+      "number": "7"
+    },
+    {
+      "id": "p-metcalf",
+      "name": "DK Metcalf",
+      "team": "SEA",
+      "position": "WR",
+      "number": "14"
+    },
+    {
+      "id": "p-lockett",
+      "name": "Tyler Lockett",
+      "team": "SEA",
+      "position": "WR",
+      "number": "16"
+    },
+    {
+      "id": "p-walker",
+      "name": "Kenneth Walker III",
+      "team": "SEA",
+      "position": "RB",
+      "number": "9"
+    },
+    {
+      "id": "p-witherspoon",
+      "name": "Ahkello Witherspoon",
+      "team": "SEA",
+      "position": "CB",
+      "number": "26"
+    }
+  ]
+}

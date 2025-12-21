@@ -1,0 +1,19 @@
+{
+  "name": "pulselive",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:service": "npm run dev --workspace @pulselive/service",
+    "dev:dashboard": "npm run dev --workspace @pulselive/dashboard",
+    "build:service": "npm run build --workspace @pulselive/service",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@types/node": "20.10.6",
+    "eslint": "8.55.0",
+    "typescript": "5.3.3"
+  }
+}

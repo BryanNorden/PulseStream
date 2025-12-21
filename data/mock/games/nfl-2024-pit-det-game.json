@@ -1,0 +1,24 @@
+{
+  "gameId": "nfl-2024-pit-det",
+  "timestamp": "2024-12-21T16:25:00Z",
+  "teams": {
+    "away": {
+      "id": "PIT",
+      "name": "Pittsburgh Steelers"
+    },
+    "home": {
+      "id": "DET",
+      "name": "Detroit Lions"
+    }
+  },
+  "viewState": {
+    "quarter": 4,
+    "clock": "11:23",
+    "awayScore": 20,
+    "homeScore": 31,
+    "down": 2,
+    "distance": 8,
+    "yardLine": "PIT 42",
+    "possession": "DET"
+  }
+}

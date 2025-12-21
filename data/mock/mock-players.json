@@ -1,0 +1,62 @@
+{
+  "players": [
+    {
+      "id": "cj-stroud",
+      "teamId": "HOU",
+      "jersey": 7,
+      "position": "QB",
+      "name": "C.J. Stroud",
+      "statLine": {
+        "cmp": 19,
+        "att": 27,
+        "passYds": 234,
+        "passTd": 2,
+        "ints": 0,
+        "rushYds": 8,
+        "rushTd": 0
+      }
+    },
+    {
+      "id": "nico-collins",
+      "teamId": "HOU",
+      "jersey": 12,
+      "position": "WR",
+      "name": "Nico Collins",
+      "statLine": {
+        "rec": 7,
+        "recYds": 94,
+        "recTd": 1
+      }
+    },
+    {
+      "id": "anthony-richardson",
+      "teamId": "IND",
+      "jersey": 5,
+      "position": "QB",
+      "name": "Anthony Richardson",
+      "statLine": {
+        "cmp": 16,
+        "att": 22,
+        "passYds": 198,
+        "passTd": 1,
+        "ints": 0,
+        "rushYds": 45,
+        "rushTd": 1
+      }
+    },
+    {
+      "id": "jonathan-taylor",
+      "teamId": "IND",
+      "jersey": 28,
+      "position": "RB",
+      "name": "Jonathan Taylor",
+      "statLine": {
+        "car": 18,
+        "rushYds": 112,
+        "rushTd": 1,
+        "rec": 1,
+        "recYds": 6
+      }
+    }
+  ]
+}

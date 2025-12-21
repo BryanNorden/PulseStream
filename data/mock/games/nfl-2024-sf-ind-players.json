@@ -1,0 +1,75 @@
+{
+  "gameId": "nfl-2024-sf-ind",
+  "players": [
+    {
+      "id": "p-purdy",
+      "name": "Brock Purdy",
+      "team": "SF",
+      "position": "QB",
+      "number": "13"
+    },
+    {
+      "id": "p-mccaffrey",
+      "name": "Christian McCaffrey",
+      "team": "SF",
+      "position": "RB",
+      "number": "23"
+    },
+    {
+      "id": "p-deebo",
+      "name": "Deebo Samuel",
+      "team": "SF",
+      "position": "WR",
+      "number": "19"
+    },
+    {
+      "id": "p-aiyuk",
+      "name": "Brandon Aiyuk",
+      "team": "SF",
+      "position": "WR",
+      "number": "11"
+    },
+    {
+      "id": "p-bosa",
+      "name": "Nick Bosa",
+      "team": "SF",
+      "position": "DE",
+      "number": "97"
+    },
+    {
+      "id": "p-richardson",
+      "name": "Anthony Richardson",
+      "team": "IND",
+      "position": "QB",
+      "number": "5"
+    },
+    {
+      "id": "p-taylor",
+      "name": "Jonathan Taylor",
+      "team": "IND",
+      "position": "RB",
+      "number": "28"
+    },
+    {
+      "id": "p-pittman",
+      "name": "Michael Pittman Jr.",
+      "team": "IND",
+      "position": "WR",
+      "number": "11"
+    },
+    {
+      "id": "p-downs",
+      "name": "Josh Downs",
+      "team": "IND",
+      "position": "WR",
+      "number": "1"
+    },
+    {
+      "id": "p-gilmore",
+      "name": "Stephon Gilmore",
+      "team": "IND",
+      "position": "CB",
+      "number": "5"
+    }
+  ]
+}

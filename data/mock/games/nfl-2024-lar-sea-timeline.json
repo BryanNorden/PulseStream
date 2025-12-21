@@ -1,0 +1,74 @@
+{
+  "gameId": "nfl-2024-lar-sea",
+  "frames": [
+    {
+      "clockMs": 420000,
+      "type": "highlight",
+      "payload": {
+        "id": "h1",
+        "type": "TD",
+        "quarter": 1,
+        "playTime": "6:58",
+        "description": "Matthew Stafford 34 yard TD pass to Puka Nacua"
+      }
+    },
+    {
+      "clockMs": 840000,
+      "type": "highlight",
+      "payload": {
+        "id": "h2",
+        "type": "TD",
+        "quarter": 1,
+        "playTime": "0:15",
+        "description": "Kenneth Walker III 5 yard TD run"
+      }
+    },
+    {
+      "clockMs": 1020000,
+      "type": "highlight",
+      "payload": {
+        "id": "h3",
+        "type": "FG",
+        "quarter": 2,
+        "playTime": "12:42",
+        "description": "Joshua Karty 48 yard FG"
+      }
+    },
+    {
+      "clockMs": 1260000,
+      "type": "highlight",
+      "payload": {
+        "id": "h4",
+        "type": "BIG_PLAY",
+        "quarter": 2,
+        "playTime": "8:37",
+        "description": "Matthew Stafford 52 yard pass to Cooper Kupp"
+      }
+    },
+    {
+      "clockMs": 1380000,
+      "type": "highlight",
+      "payload": {
+        "id": "h5",
+        "type": "FG",
+        "quarter": 2,
+        "playTime": "6:34",
+        "description": "Joshua Karty 29 yard FG"
+      }
+    },
+    {
+      "clockMs": 1500000,
+      "type": "gameState",
+      "payload": {
+        "quarter": 2,
+        "clock": "4:18",
+        "awayScore": 13,
+        "homeScore": 7,
+        "down": 2,
+        "distance": 5,
+        "yardLine": "SEA 42",
+        "possession": "LAR"
+      }
+    }
+  ]
+}

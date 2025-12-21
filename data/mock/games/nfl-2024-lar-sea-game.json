@@ -1,0 +1,24 @@
+{
+  "gameId": "nfl-2024-lar-sea",
+  "timestamp": "2024-12-18T20:15:00Z",
+  "teams": {
+    "away": {
+      "id": "LAR",
+      "name": "Los Angeles Rams"
+    },
+    "home": {
+      "id": "SEA",
+      "name": "Seattle Seahawks"
+    }
+  },
+  "viewState": {
+    "quarter": 2,
+    "clock": "2:34",
+    "awayScore": 13,
+    "homeScore": 7,
+    "down": 3,
+    "distance": 8,
+    "yardLine": "SEA 35",
+    "possession": "LAR"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "gameId": "nfl-2024-pit-det",
+  "players": [
+    {
+      "id": "p-pickett",
+      "name": "Kenny Pickett",
+      "team": "PIT",
+      "position": "QB",
+      "number": "8"
+    },
+    {
+      "id": "p-harris",
+      "name": "Najee Harris",
+      "team": "PIT",
+      "position": "RB",
+      "number": "22"
+    },
+    {
+      "id": "p-pickens",
+      "name": "George Pickens",
+      "team": "PIT",
+      "position": "WR",
+      "number": "14"
+    },
+    {
+      "id": "p-johnson-pit",
+      "name": "Diontae Johnson",
+      "team": "PIT",
+      "position": "WR",
+      "number": "18"
+    },
+    {
+      "id": "p-watt",
+      "name": "T.J. Watt",
+      "team": "PIT",
+      "position": "LB",
+      "number": "90"
+    },
+    {
+      "id": "p-goff",
+      "name": "Jared Goff",
+      "team": "DET",
+      "position": "QB",
+      "number": "16"
+    },
+    {
+      "id": "p-gibbs",
+      "name": "Jahmyr Gibbs",
+      "team": "DET",
+      "position": "RB",
+      "number": "26"
+    },
+    {
+      "id": "p-montgomery",
+      "name": "David Montgomery",
+      "team": "DET",
+      "position": "RB",
+      "number": "5"
+    },
+    {
+      "id": "p-stjames",
+      "name": "Amon-Ra St. Brown",
+      "team": "DET",
+      "position": "WR",
+      "number": "14"
+    },
+    {
+      "id": "p-laporta",
+      "name": "Sam LaPorta",
+      "team": "DET",
+      "position": "TE",
+      "number": "87"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "gameId": "nfl-2024-den-jax",
+  "highlights": [
+    {
+      "id": "h1",
+      "type": "TD",
+      "quarter": 1,
+      "timestamp": 380000,
+      "playTime": "7:42",
+      "description": "Bo Nix 18 yard TD pass to Courtland Sutton"
+    },
+    {
+      "id": "h2",
+      "type": "TD",
+      "quarter": 1,
+      "timestamp": 720000,
+      "playTime": "2:03",
+      "description": "Trevor Lawrence 42 yard TD pass to Christian Kirk"
+    },
+    {
+      "id": "h3",
+      "type": "TD",
+      "quarter": 2,
+      "timestamp": 1050000,
+      "playTime": "11:32",
+      "description": "Javonte Williams 8 yard TD run"
+    },
+    {
+      "id": "h4",
+      "type": "TD",
+      "quarter": 2,
+      "timestamp": 1290000,
+      "playTime": "7:28",
+      "description": "Travis Etienne Jr. 25 yard TD run"
+    },
+    {
+      "id": "h5",
+      "type": "BIG_PLAY",
+      "quarter": 2,
+      "timestamp": 1440000,
+      "playTime": "4:52",
+      "description": "Bo Nix 64 yard pass to Marvin Mims Jr."
+    },
+    {
+      "id": "h6",
+      "type": "TD",
+      "quarter": 2,
+      "timestamp": 1500000,
+      "playTime": "3:48",
+      "description": "Bo Nix 3 yard TD run"
+    },
+    {
+      "id": "h7",
+      "type": "FG",
+      "quarter": 3,
+      "timestamp": 1860000,
+      "playTime": "9:15",
+      "description": "Wil Lutz 35 yard FG"
+    }
+  ]
+}

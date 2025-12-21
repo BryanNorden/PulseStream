@@ -1,0 +1,161 @@
+{
+  "frames": [
+    {
+      "frameId": "f-100",
+      "type": "clockSync",
+      "serverTs": 1732980000000,
+      "clockMs": 0,
+      "payload": { "period": 1, "isLive": false }
+    },
+    {
+      "frameId": "f-110",
+      "type": "gameState",
+      "clockMs": 0,
+      "serverTs": 1732980001000,
+      "payload": {
+        "score": { "home": 0, "away": 0 },
+        "period": 1,
+        "downDistance": "1st & 10",
+        "ballOn": "IND 25",
+        "possession": "IND"
+      }
+    },
+    {
+      "frameId": "f-200",
+      "type": "highlight",
+      "clockMs": 345000,
+      "serverTs": 1732980300000,
+      "payload": {
+        "id": "hl-1",
+        "teamId": "HOU",
+        "title": "TOUCHDOWN TEXANS",
+        "description": "Stroud 12y TD to Collins",
+        "quarter": 1
+      }
+    },
+    {
+      "frameId": "f-210",
+      "type": "gameState",
+      "clockMs": 345000,
+      "serverTs": 1732980300500,
+      "payload": {
+        "score": { "home": 0, "away": 7 },
+        "period": 1,
+        "downDistance": "KICKOFF",
+        "ballOn": "IND 35",
+        "possession": "IND"
+      }
+    },
+    {
+      "frameId": "f-300",
+      "type": "highlight",
+      "clockMs": 628000,
+      "serverTs": 1732980480000,
+      "payload": {
+        "id": "hl-2",
+        "teamId": "IND",
+        "title": "Field Goal COLTS",
+        "description": "Matt Gay 38y FG",
+        "quarter": 1
+      }
+    },
+    {
+      "frameId": "f-310",
+      "type": "gameState",
+      "clockMs": 628000,
+      "serverTs": 1732980480500,
+      "payload": {
+        "score": { "home": 3, "away": 7 },
+        "period": 1,
+        "downDistance": "KICKOFF",
+        "ballOn": "HOU 25",
+        "possession": "HOU"
+      }
+    },
+    {
+      "frameId": "f-400",
+      "type": "highlight",
+      "clockMs": 975000,
+      "serverTs": 1732980660000,
+      "payload": {
+        "id": "hl-3",
+        "teamId": "IND",
+        "title": "BIG PLAY",
+        "description": "Jonathan Taylor 28y run",
+        "quarter": 2
+      }
+    },
+    {
+      "frameId": "f-500",
+      "type": "highlight",
+      "clockMs": 1178000,
+      "serverTs": 1732980780000,
+      "payload": {
+        "id": "hl-4",
+        "teamId": "IND",
+        "title": "TOUCHDOWN COLTS",
+        "description": "Anthony Richardson 8y TD run",
+        "quarter": 2
+      }
+    },
+    {
+      "frameId": "f-510",
+      "type": "gameState",
+      "clockMs": 1178000,
+      "serverTs": 1732980780500,
+      "payload": {
+        "score": { "home": 10, "away": 7 },
+        "period": 2,
+        "downDistance": "KICKOFF",
+        "ballOn": "HOU 25",
+        "possession": "HOU"
+      }
+    },
+    {
+      "frameId": "f-600",
+      "type": "highlight",
+      "clockMs": 1362000,
+      "serverTs": 1732980900000,
+      "payload": {
+        "id": "hl-5",
+        "teamId": "HOU",
+        "title": "TOUCHDOWN TEXANS",
+        "description": "Stroud 18y TD to Tank Dell",
+        "quarter": 2
+      }
+    },
+    {
+      "frameId": "f-610",
+      "type": "gameState",
+      "clockMs": 1362000,
+      "serverTs": 1732980900500,
+      "payload": {
+        "score": { "home": 10, "away": 14 },
+        "period": 2,
+        "downDistance": "KICKOFF",
+        "ballOn": "IND 25",
+        "possession": "IND"
+      }
+    },
+    {
+      "frameId": "f-700",
+      "type": "clockSync",
+      "clockMs": 1529000,
+      "serverTs": 1732981020000,
+      "payload": { "period": 2, "isLive": false }
+    },
+    {
+      "frameId": "f-710",
+      "type": "gameState",
+      "clockMs": 1529000,
+      "serverTs": 1732981020500,
+      "payload": {
+        "score": { "home": 17, "away": 14 },
+        "period": 2,
+        "downDistance": "3rd & 1",
+        "ballOn": "IND 52",
+        "possession": "IND"
+      }
+    }
+  ]
+}

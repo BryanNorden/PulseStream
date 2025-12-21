@@ -1,0 +1,24 @@
+{
+  "gameId": "nfl-2024-sf-ind",
+  "timestamp": "2024-12-22T20:15:00Z",
+  "teams": {
+    "away": {
+      "id": "SF",
+      "name": "San Francisco 49ers"
+    },
+    "home": {
+      "id": "IND",
+      "name": "Indianapolis Colts"
+    }
+  },
+  "viewState": {
+    "quarter": 2,
+    "clock": "5:12",
+    "awayScore": 17,
+    "homeScore": 10,
+    "down": 2,
+    "distance": 7,
+    "yardLine": "IND 28",
+    "possession": "SF"
+  }
+}

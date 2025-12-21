@@ -1,0 +1,77 @@
+{
+  "gameId": "nfl-2024-pit-det",
+  "highlights": [
+    {
+      "id": "h1",
+      "type": "TD",
+      "quarter": 1,
+      "timestamp": 420000,
+      "playTime": "6:58",
+      "description": "Jared Goff 24 yard TD pass to Amon-Ra St. Brown"
+    },
+    {
+      "id": "h2",
+      "type": "FG",
+      "quarter": 1,
+      "timestamp": 780000,
+      "playTime": "1:02",
+      "description": "Chris Boswell 47 yard FG"
+    },
+    {
+      "id": "h3",
+      "type": "TD",
+      "quarter": 2,
+      "timestamp": 1020000,
+      "playTime": "12:42",
+      "description": "Jahmyr Gibbs 32 yard TD run"
+    },
+    {
+      "id": "h4",
+      "type": "TD",
+      "quarter": 2,
+      "timestamp": 1260000,
+      "playTime": "8:36",
+      "description": "Kenny Pickett 15 yard TD pass to George Pickens"
+    },
+    {
+      "id": "h5",
+      "type": "BIG_PLAY",
+      "quarter": 2,
+      "timestamp": 1380000,
+      "playTime": "6:32",
+      "description": "Jared Goff 58 yard pass to Sam LaPorta"
+    },
+    {
+      "id": "h6",
+      "type": "TD",
+      "quarter": 2,
+      "timestamp": 1440000,
+      "playTime": "5:28",
+      "description": "David Montgomery 4 yard TD run"
+    },
+    {
+      "id": "h7",
+      "type": "TD",
+      "quarter": 3,
+      "timestamp": 1920000,
+      "playTime": "8:04",
+      "description": "Najee Harris 18 yard TD run"
+    },
+    {
+      "id": "h8",
+      "type": "TD",
+      "quarter": 3,
+      "timestamp": 2100000,
+      "playTime": "5:02",
+      "description": "Jared Goff 22 yard TD pass to Amon-Ra St. Brown"
+    },
+    {
+      "id": "h9",
+      "type": "FG",
+      "quarter": 4,
+      "timestamp": 2340000,
+      "playTime": "11:58",
+      "description": "Michael Badgley 28 yard FG"
+    }
+  ]
+}

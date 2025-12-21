@@ -1,0 +1,239 @@
+{
+  "gameId": "hou-ind-2023-11-30",
+  "teams": {
+    "home": {
+      "id": "ind",
+      "city": "Indianapolis",
+      "name": "Colts",
+      "abbr": "IND",
+      "primaryColor": "#003C7F"
+    },
+    "away": {
+      "id": "hou",
+      "city": "Houston",
+      "name": "Texans",
+      "abbr": "HOU",
+      "primaryColor": "#03202F"
+    }
+  },
+  "initialState": {
+    "period": 2,
+    "clockMs": 270000,
+    "isLive": true,
+    "score": {
+      "home": 17,
+      "away": 14
+    },
+    "drive": {
+      "possession": "home",
+      "downDistance": {
+        "down": 3,
+        "toGo": 1
+      },
+      "ballOn": 52
+    }
+  },
+  "players": [
+    {
+      "id": "cj-stroud",
+      "teamId": "hou",
+      "jersey": 7,
+      "name": "C.J. Stroud",
+      "position": "QB",
+      "headline": "19/27, 234 YDS, 2 TD",
+      "statLine": {
+        "passingYards": 234,
+        "touchdowns": 2,
+        "completions": 19,
+        "attempts": 27
+      }
+    },
+    {
+      "id": "nico-collins",
+      "teamId": "hou",
+      "jersey": 12,
+      "name": "Nico Collins",
+      "position": "WR",
+      "headline": "7 REC, 94 YDS, 1 TD",
+      "statLine": {
+        "receivingYards": 94,
+        "receptions": 7,
+        "touchdowns": 1
+      }
+    },
+    {
+      "id": "anthony-richardson",
+      "teamId": "ind",
+      "jersey": 5,
+      "name": "Anthony Richardson",
+      "position": "QB",
+      "headline": "16/22, 198 YDS, 1 TD",
+      "statLine": {
+        "passingYards": 198,
+        "touchdowns": 1,
+        "completions": 16,
+        "attempts": 22
+      }
+    },
+    {
+      "id": "jonathan-taylor",
+      "teamId": "ind",
+      "jersey": 28,
+      "name": "Jonathan Taylor",
+      "position": "RB",
+      "headline": "18 CAR, 112 YDS, 1 TD",
+      "statLine": {
+        "rushingYards": 112,
+        "touchdowns": 1,
+        "carries": 18
+      }
+    }
+  ],
+  "highlights": [
+    {
+      "id": "h1",
+      "teamId": "hou",
+      "type": "touchdown",
+      "description": "C.J. Stroud 12 yard TD pass to Nico Collins",
+      "quarter": 1,
+      "clockMs": 540000,
+      "driveSequence": 3
+    },
+    {
+      "id": "h2",
+      "teamId": "ind",
+      "type": "field_goal",
+      "description": "Matt Gay 38 yard field goal",
+      "quarter": 1,
+      "clockMs": 270000,
+      "driveSequence": 6
+    },
+    {
+      "id": "h3",
+      "teamId": "ind",
+      "type": "big_play",
+      "description": "Jonathan Taylor 28 yard run",
+      "quarter": 2,
+      "clockMs": 828000,
+      "driveSequence": 9
+    },
+    {
+      "id": "h4",
+      "teamId": "ind",
+      "type": "touchdown",
+      "description": "Anthony Richardson 8 yard TD run",
+      "quarter": 2,
+      "clockMs": 645000,
+      "driveSequence": 11
+    },
+    {
+      "id": "h5",
+      "teamId": "hou",
+      "type": "touchdown",
+      "description": "C.J. Stroud 18 yard TD pass to Tank Dell",
+      "quarter": 2,
+      "clockMs": 438000,
+      "driveSequence": 14
+    }
+  ],
+  "timeline": [
+    {
+      "clockMs": 900000,
+      "payload": {
+        "kind": "clockSync",
+        "data": {
+          "period": 2,
+          "clockMs": 900000,
+          "isLive": true
+        }
+      }
+    },
+    {
+      "clockMs": 870000,
+      "payload": {
+        "kind": "gameState",
+        "data": {
+          "period": 2,
+          "clockMs": 870000,
+          "isLive": true,
+          "score": { "home": 10, "away": 7 },
+          "drive": {
+            "possession": "away",
+            "downDistance": { "down": 2, "toGo": 5 },
+            "ballOn": 38
+          }
+        }
+      }
+    },
+    {
+      "clockMs": 828000,
+      "payload": {
+        "kind": "highlight",
+        "data": {
+          "id": "h3",
+          "teamId": "ind",
+          "type": "big_play",
+          "description": "Jonathan Taylor 28 yard run",
+          "quarter": 2,
+          "clockMs": 828000,
+          "driveSequence": 9
+        }
+      }
+    },
+    {
+      "clockMs": 720000,
+      "payload": {
+        "kind": "playerStat",
+        "data": {
+          "playerId": "jonathan-taylor",
+          "delta": { "rushingYards": 28, "carries": 1 }
+        }
+      }
+    },
+    {
+      "clockMs": 645000,
+      "payload": {
+        "kind": "highlight",
+        "data": {
+          "id": "h4",
+          "teamId": "ind",
+          "type": "touchdown",
+          "description": "Anthony Richardson 8 yard TD run",
+          "quarter": 2,
+          "clockMs": 645000,
+          "driveSequence": 11
+        }
+      }
+    },
+    {
+      "clockMs": 540000,
+      "payload": {
+        "kind": "highlight",
+        "data": {
+          "id": "h1",
+          "teamId": "hou",
+          "type": "touchdown",
+          "description": "C.J. Stroud 12 yard TD pass to Nico Collins",
+          "quarter": 1,
+          "clockMs": 540000,
+          "driveSequence": 3
+        }
+      }
+    },
+    {
+      "clockMs": 438000,
+      "payload": {
+        "kind": "highlight",
+        "data": {
+          "id": "h5",
+          "teamId": "hou",
+          "type": "touchdown",
+          "description": "C.J. Stroud 18 yard TD pass to Tank Dell",
+          "quarter": 2,
+          "clockMs": 438000,
+          "driveSequence": 14
+        }
+      }
+    }
+  ]
+}

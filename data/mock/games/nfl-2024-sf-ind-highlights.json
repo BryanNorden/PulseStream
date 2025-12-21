@@ -1,0 +1,53 @@
+{
+  "gameId": "nfl-2024-sf-ind",
+  "highlights": [
+    {
+      "id": "h1",
+      "type": "FG",
+      "quarter": 1,
+      "timestamp": 540000,
+      "playTime": "5:02",
+      "description": "Matt Gay 42 yard FG"
+    },
+    {
+      "id": "h2",
+      "type": "TD",
+      "quarter": 1,
+      "timestamp": 780000,
+      "playTime": "1:04",
+      "description": "Jonathan Taylor 38 yard TD run"
+    },
+    {
+      "id": "h3",
+      "type": "TD",
+      "quarter": 2,
+      "timestamp": 960000,
+      "playTime": "13:58",
+      "description": "Brock Purdy 28 yard TD pass to Deebo Samuel"
+    },
+    {
+      "id": "h4",
+      "type": "BIG_PLAY",
+      "quarter": 2,
+      "timestamp": 1200000,
+      "playTime": "9:56",
+      "description": "Christian McCaffrey 45 yard run"
+    },
+    {
+      "id": "h5",
+      "type": "TD",
+      "quarter": 2,
+      "timestamp": 1260000,
+      "playTime": "8:52",
+      "description": "Christian McCaffrey 12 yard TD run"
+    },
+    {
+      "id": "h6",
+      "type": "FG",
+      "quarter": 2,
+      "timestamp": 1380000,
+      "playTime": "6:44",
+      "description": "Jake Moody 38 yard FG"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "games": [
+    {
+      "id": "nfl-2024-lar-sea",
+      "label": "LAR @ SEA",
+      "away": {
+        "id": "LAR",
+        "city": "Los Angeles",
+        "name": "Los Angeles Rams",
+        "abbr": "LAR",
+        "primaryColor": "#003594"
+      },
+      "home": {
+        "id": "SEA",
+        "city": "Seattle",
+        "name": "Seattle Seahawks",
+        "abbr": "SEA",
+        "primaryColor": "#002244"
+      }
+    },
+    {
+      "id": "nfl-2024-den-jax",
+      "label": "JAX @ DEN",
+      "away": {
+        "id": "JAX",
+        "city": "Jacksonville",
+        "name": "Jacksonville Jaguars",
+        "abbr": "JAX",
+        "primaryColor": "#006778"
+      },
+      "home": {
+        "id": "DEN",
+        "city": "Denver",
+        "name": "Denver Broncos",
+        "abbr": "DEN",
+        "primaryColor": "#FB4F14"
+      }
+    },
+    {
+      "id": "nfl-2024-sf-ind",
+      "label": "SF @ IND",
+      "away": {
+        "id": "SF",
+        "city": "San Francisco",
+        "name": "San Francisco 49ers",
+        "abbr": "SF",
+        "primaryColor": "#AA0000"
+      },
+      "home": {
+        "id": "IND",
+        "city": "Indianapolis",
+        "name": "Indianapolis Colts",
+        "abbr": "IND",
+        "primaryColor": "#002C5F"
+      }
+    },
+    {
+      "id": "nfl-2024-pit-det",
+      "label": "PIT @ DET",
+      "away": {
+        "id": "PIT",
+        "city": "Pittsburgh",
+        "name": "Pittsburgh Steelers",
+        "abbr": "PIT",
+        "primaryColor": "#FFB612"
+      },
+      "home": {
+        "id": "DET",
+        "city": "Detroit",
+        "name": "Detroit Lions",
+        "abbr": "DET",
+        "primaryColor": "#0076B6"
+      }
+    }
+  ]
+}

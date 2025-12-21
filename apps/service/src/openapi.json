@@ -1,0 +1,395 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "PulseStream API",
+    "version": "0.1.0",
+    "description": "Mock NFL second-screen API used by the PulseStream dashboard."
+  },
+  "servers": [
+    { "url": "http://localhost:4001" }
+  ],
+  "paths": {
+    "/health": {
+      "get": {
+        "summary": "Health check",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "status": { "type": "string" }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/games": {
+      "get": {
+        "summary": "List available mock games",
+        "tags": ["Games"],
+        "responses": {
+          "200": {
+            "description": "List of games",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "games": {
+                      "type": "array",
+                      "items": { "$ref": "#/components/schemas/GameListItem" }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/game/{id}/state": {
+      "get": {
+        "summary": "Get base snapshot for a game",
+        "tags": ["Games"],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Game snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "gameId": { "type": "string" },
+                    "state": { "$ref": "#/components/schemas/GameStateSnapshot" }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Game not found"
+          }
+        }
+      }
+    },
+    "/game/{id}/players": {
+      "get": {
+        "summary": "Get players for a game",
+        "tags": ["Games"],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Players",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "gameId": { "type": "string" },
+                    "players": {
+                      "type": "array",
+                      "items": { "$ref": "#/components/schemas/PlayerInfo" }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/game/{id}/highlights": {
+      "get": {
+        "summary": "Get highlights for a game",
+        "tags": ["Games"],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Highlights",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "gameId": { "type": "string" },
+                    "highlights": {
+                      "type": "array",
+                      "items": { "$ref": "#/components/schemas/HighlightMoment" }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/game/{id}/timeline": {
+      "get": {
+        "summary": "Get scripted timeline frames for a game",
+        "tags": ["Games"],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Timeline frames",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "gameId": { "type": "string" },
+                    "frames": {
+                      "type": "array",
+                      "items": { "$ref": "#/components/schemas/TimelineFrame" }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/mock/game/state": {
+      "get": {
+        "summary": "Get current live mock game state",
+        "tags": ["Mock"],
+        "responses": {
+          "200": {
+            "description": "Live game state",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/LiveGameState" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/mock/game/stream": {
+      "get": {
+        "summary": "Live mock game SSE stream",
+        "tags": ["Mock"],
+        "responses": {
+          "200": {
+            "description": "text/event-stream of LiveGameState JSON objects",
+            "content": {
+              "text/event-stream": {
+                "schema": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/game/{id}/stream": {
+      "get": {
+        "summary": "Timeline SSE stream for a game",
+        "tags": ["Games"],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          },
+          {
+            "name": "lastClockMs",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "integer" },
+            "description": "Start streaming after this game clock (ms)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "text/event-stream of timeline frames",
+            "content": {
+              "text/event-stream": {
+                "schema": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "TeamInfo": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "city": { "type": "string" },
+          "name": { "type": "string" },
+          "abbr": { "type": "string" },
+          "primaryColor": { "type": "string" }
+        }
+      },
+      "ScoreBreakdown": {
+        "type": "object",
+        "properties": {
+          "home": { "type": "integer" },
+          "away": { "type": "integer" }
+        }
+      },
+      "DownDistance": {
+        "type": "object",
+        "properties": {
+          "down": { "type": "integer" },
+          "toGo": { "type": "integer" }
+        }
+      },
+      "DriveState": {
+        "type": "object",
+        "properties": {
+          "possession": { "type": "string" },
+          "downDistance": { "$ref": "#/components/schemas/DownDistance" },
+          "ballOn": { "type": "integer" }
+        }
+      },
+      "GameStateSnapshot": {
+        "type": "object",
+        "properties": {
+          "period": { "type": "integer" },
+          "clockMs": { "type": "integer" },
+          "isLive": { "type": "boolean" },
+          "score": { "$ref": "#/components/schemas/ScoreBreakdown" },
+          "drive": { "$ref": "#/components/schemas/DriveState" }
+        }
+      },
+      "PlayerStatLine": {
+        "type": "object",
+        "properties": {
+          "passingYards": { "type": "integer", "nullable": true },
+          "rushingYards": { "type": "integer", "nullable": true },
+          "receivingYards": { "type": "integer", "nullable": true },
+          "completions": { "type": "integer", "nullable": true },
+          "attempts": { "type": "integer", "nullable": true },
+          "touchdowns": { "type": "integer", "nullable": true },
+          "interceptions": { "type": "integer", "nullable": true },
+          "carries": { "type": "integer", "nullable": true },
+          "receptions": { "type": "integer", "nullable": true }
+        }
+      },
+      "PlayerInfo": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "teamId": { "type": "string" },
+          "jersey": { "type": "integer" },
+          "name": { "type": "string" },
+          "position": { "type": "string" },
+          "headline": { "type": "string" },
+          "statLine": { "$ref": "#/components/schemas/PlayerStatLine" }
+        }
+      },
+      "HighlightMoment": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "teamId": { "type": "string" },
+          "type": { "type": "string" },
+          "description": { "type": "string" },
+          "quarter": { "type": "integer" },
+          "clockMs": { "type": "integer" },
+          "driveSequence": { "type": "integer" }
+        }
+      },
+      "TimelineFrame": {
+        "type": "object",
+        "properties": {
+          "frameId": { "type": "string" },
+          "type": { "type": "string" },
+          "clockMs": { "type": "integer" },
+          "serverTs": { "type": "integer" },
+          "payload": { "type": "object" }
+        }
+      },
+      "GameListItem": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "label": { "type": "string" },
+          "home": { "$ref": "#/components/schemas/TeamInfo" },
+          "away": { "$ref": "#/components/schemas/TeamInfo" }
+        }
+      },
+      "LiveGameState": {
+        "type": "object",
+        "properties": {
+          "gameId": { "type": "string" },
+          "homeTeam": {
+            "type": "object",
+            "properties": {
+              "id": { "type": "string" },
+              "name": { "type": "string" },
+              "abbreviation": { "type": "string" },
+              "logoURL": { "type": "string", "nullable": true },
+              "primaryColor": { "type": "string" },
+              "score": { "type": "integer" },
+              "timeouts": { "type": "integer" }
+            }
+          },
+          "awayTeam": {
+            "type": "object",
+            "properties": {
+              "id": { "type": "string" },
+              "name": { "type": "string" },
+              "abbreviation": { "type": "string" },
+              "logoURL": { "type": "string", "nullable": true },
+              "primaryColor": { "type": "string" },
+              "score": { "type": "integer" },
+              "timeouts": { "type": "integer" }
+            }
+          },
+          "clock": {
+            "type": "object",
+            "properties": {
+              "quarter": { "type": "integer" },
+              "time": { "type": "string" },
+              "isHalftime": { "type": "boolean" },
+              "isOvertime": { "type": "boolean" },
+              "isGameOver": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

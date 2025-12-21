@@ -1,0 +1,45 @@
+{
+  "gameId": "nfl-2024-lar-sea",
+  "highlights": [
+    {
+      "id": "h1",
+      "type": "TD",
+      "quarter": 1,
+      "timestamp": 420000,
+      "playTime": "6:58",
+      "description": "Matthew Stafford 34 yard TD pass to Puka Nacua"
+    },
+    {
+      "id": "h2",
+      "type": "TD",
+      "quarter": 1,
+      "timestamp": 840000,
+      "playTime": "0:15",
+      "description": "Kenneth Walker III 5 yard TD run"
+    },
+    {
+      "id": "h3",
+      "type": "FG",
+      "quarter": 2,
+      "timestamp": 1020000,
+      "playTime": "12:42",
+      "description": "Joshua Karty 48 yard FG"
+    },
+    {
+      "id": "h4",
+      "type": "BIG_PLAY",
+      "quarter": 2,
+      "timestamp": 1260000,
+      "playTime": "8:37",
+      "description": "Matthew Stafford 52 yard pass to Cooper Kupp"
+    },
+    {
+      "id": "h5",
+      "type": "FG",
+      "quarter": 2,
+      "timestamp": 1380000,
+      "playTime": "6:34",
+      "description": "Joshua Karty 29 yard FG"
+    }
+  ]
+}
